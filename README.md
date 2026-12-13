@@ -1,4 +1,8 @@
-# 考古題解題學習站（資料驅動・科目不限）
+<div align="center">
+
+<img src="assets/banner.svg" alt="Exam-Study-Site" width="100%"/>
+
+</div>
 
 **Language:** [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md) [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md)
 
