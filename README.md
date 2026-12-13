@@ -4,6 +4,24 @@
 
 </div>
 
+## 示範 · Demo
+
+<div align="center">
+
+<img src="assets/demo.svg" alt="示範 · Demo" width="820"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    A[索引檔 subjects.js] --> B[科目與年份]
+    B --> C[題庫資料]
+    C --> D[作答與詳解]
+    D --> E[離線 PWA]
+```
+
+
+
 **Language:** [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md) [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md)
 
 純靜態的考古題練習站：**沒有建置工具、沒有框架、沒有 CDN**，所有頁面用相對路徑，

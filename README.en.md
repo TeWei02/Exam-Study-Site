@@ -4,6 +4,24 @@
 
 </div>
 
+## Demo
+
+<div align="center">
+
+<img src="assets/demo.svg" alt="Demo" width="820"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    A[Index subjects.js] --> B[Subjects and years]
+    B --> C[Question data]
+    C --> D[Answer and explanation]
+    D --> E[Offline PWA]
+```
+
+
+
 **Language:** [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md)
 
 A purely static past-exam practice site: **no build tools, no frameworks, no CDN**. All pages use relative
